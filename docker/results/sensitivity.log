@@ -1,0 +1,50 @@
+[sens] Fig. 4, 2 agents, am_qd: success 20/20
+[sens]   mission_time unperturbed    4.8000  mean   4.7650  min   4.7000  median   4.7000  max   5.1000
+[sens]   arc_length   unperturbed    2.7156  mean   2.7353  min   2.7156  median   2.7320  max   2.7658
+[sens]   smoothness   unperturbed    3.8881  mean   4.3644  min   3.8881  median   4.4320  max   4.5155
+[sens]   comp_ms      unperturbed    0.2442  mean   0.3117  min   0.2442  median   0.2933  max   0.5517
+[sens] Fig. 4, 2 agents, acado: success 14/20
+[sens]   mission_time unperturbed    5.7000  mean   6.3214  min   5.7000  median   6.3500  max   6.7000
+[sens]   arc_length   unperturbed    4.2752  mean   4.4876  min   4.2752  median   4.4941  max   4.6585
+[sens]   smoothness   unperturbed    8.5691  mean  15.6817  min   8.5691  median  15.3959  max  22.5769
+[sens]   comp_ms      unperturbed    2.2842  mean   3.2014  min   2.2842  median   3.1094  max   4.1018
+[sens] Fig. 4, 4 agents, am_qd: success 20/20
+[sens]   mission_time unperturbed    4.6000  mean   4.8850  min   4.6000  median   4.9000  max   5.3000
+[sens]   arc_length   unperturbed    2.7533  mean   2.8261  min   2.7533  median   2.8332  max   2.8812
+[sens]   smoothness   unperturbed    6.3913  mean   6.6366  min   6.3598  median   6.5879  max   7.2103
+[sens]   comp_ms      unperturbed    0.2627  mean   0.3145  min   0.2499  median   0.3204  max   0.4179
+[sens] Fig. 4, 4 agents, acado: success 10/20
+[sens]   mission_time unperturbed    8.7000  mean   7.8800  min   7.1000  median   7.9500  max   8.7000
+[sens]   arc_length   unperturbed    4.5447  mean   4.8440  min   4.5447  median   4.7772  max   5.4731
+[sens]   smoothness   unperturbed   15.2657  mean  17.5847  min  12.4110  median  15.0467  max  33.2951
+[sens]   comp_ms      unperturbed    6.3445  mean   5.8873  min   4.9703  median   5.9399  max   6.7484
+[sens] Fig. 4, 6 agents, am_qd: success 20/20
+[sens]   mission_time unperturbed    6.1000  mean   5.5550  min   5.1000  median   5.5500  max   6.1000
+[sens]   arc_length   unperturbed    3.1992  mean   3.0098  min   2.7566  median   3.0133  max   3.1992
+[sens]   smoothness   unperturbed   11.0177  mean   9.6698  min   7.4928  median   9.7786  max  11.0177
+[sens]   comp_ms      unperturbed    0.4216  mean   0.3109  min   0.2360  median   0.3079  max   0.4216
+[sens] Fig. 4, 6 agents, acado: success 15/20
+[sens]   mission_time unperturbed    9.1000  mean   8.2200  min   7.4000  median   8.2000  max   9.1000
+[sens]   arc_length   unperturbed    4.3235  mean   4.5464  min   4.3235  median   4.5353  max   4.7569
+[sens]   smoothness   unperturbed   11.7776  mean  14.0462  min  10.9704  median  13.6440  max  19.8211
+[sens]   comp_ms      unperturbed   11.7652  mean  14.3367  min  11.7652  median  14.0856  max  16.6859
+[sens] Fig. 4, 8 agents, am_qd: success 20/20
+[sens]   mission_time unperturbed    6.0000  mean   5.6800  min   5.3000  median   5.7000  max   6.0000
+[sens]   arc_length   unperturbed    3.0993  mean   2.9960  min   2.7237  median   2.9860  max   3.1885
+[sens]   smoothness   unperturbed   11.5249  mean  10.0137  min   8.5280  median  10.1189  max  11.5249
+[sens]   comp_ms      unperturbed    0.4452  mean   0.4195  min   0.3123  median   0.4276  max   0.5179
+[sens] Fig. 4, 8 agents, acado: success 8/20
+[sens]   mission_time unperturbed   11.7000  mean   9.1250  min   8.4000  median   8.8500  max  11.7000
+[sens]   arc_length   unperturbed    4.4748  mean   4.5895  min   4.4748  median   4.5723  max   4.8448
+[sens]   smoothness   unperturbed   13.6430  mean  14.4432  min  12.9765  median  14.3528  max  16.1330
+[sens]   comp_ms      unperturbed   22.8877  mean  27.9288  min  22.8877  median  28.0230  max  32.1806
+[sens] released scp file: success 10/10
+[sens]   mission_time unperturbed    6.4000  mean   6.4000  min   6.4000  median   6.4000  max   6.4000
+[sens]   arc_length   unperturbed    2.0039  mean   1.9805  min   1.9499  median   1.9790  max   2.0194
+[sens]   smoothness   unperturbed    2.3615  mean   2.3396  min   2.2374  median   2.3309  max   2.5415
+[sens]   comp_ms      unperturbed    3.2285  mean   3.3007  min   3.0836  median   3.2063  max   4.3245
+[sens] released am file: success 20/20
+[sens]   mission_time unperturbed    4.7000  mean   5.3650  min   4.2000  median   5.0000  max   7.3000
+[sens]   arc_length   unperturbed    1.9991  mean   2.0285  min   1.9620  median   2.0211  max   2.1163
+[sens]   smoothness   unperturbed    4.4094  mean   4.5962  min   4.2139  median   4.4914  max   5.2020
+[sens]   comp_ms      unperturbed    0.4876  mean   0.4769  min   0.4265  median   0.4729  max   0.5575
